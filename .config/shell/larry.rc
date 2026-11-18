@@ -11,7 +11,7 @@
 # export access keys inline and are excluded from the repository.
 alias ep1="source ~/.bin/ep1.sh && aws sts get-caller-identity"
 alias ep2="source ~/.bin/ep2.sh && aws sts get-caller-identity"
-alias dns="source ~/.bin/ep1.sh && source ~/.bin/list-public-dns.sh"
+alias dns="source ~/.bin/list-public-dns.sh"
 
 alias chaaps="~/.bin/chaaps.sh"
 
@@ -22,7 +22,7 @@ alias update-chaaps-war="/bin/bash ~/.bin/update_chaaps_war.sh"
 # Stops this dev box (EC2 StopInstances) when asked for by name. This used to
 # shadow the exit builtin, but an aliased exit fires from any sourced script or
 # closed shell, so the box went down without anyone asking.
-alias shutdown="source ~/.bin/ep1.sh && source ~/.bin/shutdown_dev.sh"
+alias shutdown="source ~/.bin/shutdown_dev.sh"
 
 alias msc-cloud="sudo openvpn --config /home/will/Documents/msc-cloud.ovpn \
   --script-security 2 \
