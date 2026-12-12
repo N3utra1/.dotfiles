@@ -1,0 +1,10 @@
+#!/bin/bash
+# autorandr skips this profile when this exits 0. Right after docking, the TV
+# drops off HDMI for a moment while it syncs, and the hotplug event that fires
+# then would switch back to the laptop panel and stay there. So only call it an
+# undock if every HDMI port stays empty for a few seconds.
+for _ in 1 2 3 4 5; do
+  grep -qx connected /sys/class/drm/card0-HDMI-A-*/status && exit 0
+  sleep 1
+done
+exit 1

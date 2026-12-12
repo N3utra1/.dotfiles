@@ -1,0 +1,20 @@
+#!/bin/bash
+# Runs after autorandr applies any profile.
+
+# On the TV (docked or via the button) nothing touches the keyboard for a whole
+# episode, so X's 10 minute blanking (which also triggers xss-lock's i3lock) is
+# off there and back on the laptop panel.
+case "$AUTORANDR_CURRENT_PROFILE" in
+  tv|docked) xset s off; xset -dpms ;;
+  *)         xset s 600 600; xset +dpms ;;
+esac
+
+# Touchscreen off when docked, on for every other profile.
+if [ "$AUTORANDR_CURRENT_PROFILE" = docked ]; then
+  xinput disable 'Wacom ISDv4 E6 Finger touch'
+else
+  xinput enable 'Wacom ISDv4 E6 Finger touch'
+fi
+
+# Move sound to match the screens.
+~/.bin/autorandr-audio.sh &

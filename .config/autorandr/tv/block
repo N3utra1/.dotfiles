@@ -1,0 +1,5 @@
+#!/bin/bash
+# autorandr skips this profile when this exits 0. tv has the same screens as
+# docked, so leave docking to docked and only reach tv via the ThinkVantage
+# button (tv-toggle.sh uses --load, which ignores this).
+exit 0
