@@ -107,6 +107,9 @@ alias list='list.sh'
 # Monitor layouts saved from arandr.
 alias docked='~/.screenlayout/docked.sh'
 alias undocked='~/.screenlayout/undocked.sh'
+# Picture and sound to the TV or back to the laptop: `tv`, `tv on`, `tv off`.
+# The same script as the ThinkVantage button; it finds the TV's port itself.
+alias tv='~/.bin/tv-toggle.sh'
 
 alias topdf='soffice --headless --convert-to pdf'
 alias pyLocalServer='python3 -m http.server'
