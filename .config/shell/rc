@@ -68,11 +68,15 @@ alias swaps="ranger ~/.local/state/nvim/swap/"
 alias swap="swaps"
 
 alias tf="terraform"
+
+#TODO move to work config
 alias epwhich="aws sts get-caller-identity"
 alias awslogin="aws sso login --sso-session msc --no-browser --use-device-code"
 
 alias whatsmyip="curl https://ipinfo.io/ip && echo ''"
 alias weather="curl wttr.in/Wantage"
+
+alias mixer="pavucontrol"
 
 # ---------------------------------------------------------------- per host --
 # Settings for one machine live in ~/.config/shell/<hostname>.rc, tracked next
