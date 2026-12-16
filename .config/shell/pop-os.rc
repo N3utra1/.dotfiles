@@ -115,11 +115,6 @@ alias topdf='soffice --headless --convert-to pdf'
 alias pyLocalServer='python3 -m http.server'
 alias http='browser-sync start --server -f -w'
 
-# ----------------------------------------------------------------- ssh --
-export phi="192.168.0.128"
-alias phi='ssh phi@192.168.0.128'
-alias figma='ssh figma@figma'
-
 [ -r "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
 
 # oh-my-bash evals `history -a` before every prompt, and eval expands aliases,
