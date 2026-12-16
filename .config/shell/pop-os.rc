@@ -134,3 +134,7 @@ unset i
 # Runs on every interactive shell.
 cal
 date
+# PIA VPN state. Capped at 2s so a wedged daemon cannot stall the shell.
+if command -v piactl >/dev/null 2>&1; then
+  echo "PIA: $(timeout 2 piactl get connectionstate 2>/dev/null || echo unavailable)"
+fi
